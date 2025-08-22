@@ -1,0 +1,12 @@
+{
+  "name": "slack-robux-app",
+  "version": "1.0.0",
+  "description": "Slack app showing Free Robux article in App Home",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@slack/bolt": "^3.17.1"
+  }
+}
